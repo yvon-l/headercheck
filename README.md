@@ -10,7 +10,7 @@ Open it on any page and it reads that page's HTTP response headers, weighs them 
 
 It all runs in the browser. Nothing gets sent anywhere except to the site you're scanning.
 
-[Chrome Web Store](https://chromewebstore.google.com/detail/headercheck/hpjigpjlgonbnneifjfkgeoghpobcncj) · [What it stores](https://kimberly-wood.com/privacy/#browser-extensions)
+[Chrome Web Store](https://chromewebstore.google.com/detail/headercheck/hpjigpjlgonbnneifjfkgeoghpobcncj) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/headercheck/) · [What it stores](https://kimberly-wood.com/privacy/#browser-extensions)
 
 ## What it looks at
 
